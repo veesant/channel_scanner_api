@@ -10,11 +10,11 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-11-28T02:30:23.144580+00:00"
+    "lastUpdatedTs": "2026-11-28T18:37:41.333899+00:00"
   },
   "counts": {
     "total": 50,
-    "matched": 15
+    "matched": 14
   },
   "data": [
     {
@@ -315,29 +315,6 @@
       "current_close": 222.60000610351562,
       "recovered_halfway": true,
       "rank_score": 23.14966976508296
-    },
-    {
-      "ticker": "TECHM.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 7,
-      "middle_peak_bar": 8,
-      "second_bottom_bar": 10,
-      "first_bottom_date": "2026-10-26",
-      "middle_peak_date": "2026-11-02",
-      "second_bottom_date": "2026-11-16",
-      "first_bottom": 1733.199951171875,
-      "middle_peak": 1860.0,
-      "second_bottom": 1698.5,
-      "bottom_similarity_pct": 2.042976224425964,
-      "bounce_from_bottom_pct": 7.315950403898362,
-      "rise_after_second_bottom_pct": 6.794231640510009,
-      "current_close": 1813.9000244140625,
-      "recovered_halfway": true,
-      "rank_score": 22.06720581998241
     },
     {
       "ticker": "TITAN.NS",
