@@ -10,13 +10,36 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-11-29T01:08:19.820776+00:00"
+    "lastUpdatedTs": "2026-11-29T19:06:52.488968+00:00"
   },
   "counts": {
     "total": 50,
     "matched": 25
   },
   "data": [
+    {
+      "ticker": "TECHM.NS",
+      "tf": "1mo",
+      "bars_available": 72,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 3,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-03-01",
+      "middle_peak_date": "2026-04-01",
+      "second_bottom_date": "2026-05-01",
+      "first_bottom": 630.3223650110293,
+      "middle_peak": 740.1370298391707,
+      "second_bottom": 641.5359254750614,
+      "bottom_similarity_pct": 1.7790199248024232,
+      "bounce_from_bottom_pct": 15.36953745670511,
+      "rise_after_second_bottom_pct": 182.7433277522,
+      "current_close": 1813.9000244140625,
+      "recovered_halfway": true,
+      "rank_score": 206.3338452841027
+    },
     {
       "ticker": "ADANIPORTS.NS",
       "tf": "1mo",
@@ -39,29 +62,6 @@
       "current_close": 1880.0,
       "recovered_halfway": true,
       "rank_score": 78.29697218799572
-    },
-    {
-      "ticker": "TECHM.NS",
-      "tf": "1mo",
-      "bars_available": 72,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 3,
-      "middle_peak_bar": 4,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-03-01",
-      "middle_peak_date": "2026-04-01",
-      "second_bottom_date": "2026-05-01",
-      "first_bottom": 1260.6447300220586,
-      "middle_peak": 1480.2740596783415,
-      "second_bottom": 1283.0718509501228,
-      "bottom_similarity_pct": 1.7790199248024232,
-      "bounce_from_bottom_pct": 15.36953745670511,
-      "rise_after_second_bottom_pct": 41.371663876100016,
-      "current_close": 1813.9000244140625,
-      "recovered_halfway": true,
-      "rank_score": 64.9621814080027
     },
     {
       "ticker": "BAJFINANCE.NS",
