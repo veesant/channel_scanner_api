@@ -10,13 +10,36 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-11-28T21:21:30.821042+00:00"
+    "lastUpdatedTs": "2026-11-29T01:08:29.126918+00:00"
   },
   "counts": {
     "total": 50,
-    "matched": 14
+    "matched": 15
   },
   "data": [
+    {
+      "ticker": "TECHM.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 7,
+      "middle_peak_bar": 8,
+      "second_bottom_bar": 10,
+      "first_bottom_date": "2026-10-26",
+      "middle_peak_date": "2026-11-02",
+      "second_bottom_date": "2026-11-16",
+      "first_bottom": 866.5999755859375,
+      "middle_peak": 930.0,
+      "second_bottom": 849.25,
+      "bottom_similarity_pct": 2.042976224425964,
+      "bounce_from_bottom_pct": 7.315950403898362,
+      "rise_after_second_bottom_pct": 113.58846328102001,
+      "current_close": 1813.9000244140625,
+      "recovered_halfway": true,
+      "rank_score": 128.86143746049243
+    },
     {
       "ticker": "HDFCBANK.NS",
       "tf": "1wk",
