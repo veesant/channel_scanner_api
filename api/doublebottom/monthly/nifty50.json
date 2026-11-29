@@ -10,36 +10,13 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-11-29T19:43:28.188654+00:00"
+    "lastUpdatedTs": "2026-11-29T21:27:07.846069+00:00"
   },
   "counts": {
     "total": 50,
     "matched": 25
   },
   "data": [
-    {
-      "ticker": "TECHM.NS",
-      "tf": "1mo",
-      "bars_available": 72,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 3,
-      "middle_peak_bar": 4,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-03-01",
-      "middle_peak_date": "2026-04-01",
-      "second_bottom_date": "2026-05-01",
-      "first_bottom": 630.3223650110293,
-      "middle_peak": 740.1370932685144,
-      "second_bottom": 641.5359254750614,
-      "bottom_similarity_pct": 1.7790199248024232,
-      "bounce_from_bottom_pct": 15.369547343812147,
-      "rise_after_second_bottom_pct": 182.7433277522,
-      "current_close": 1813.9000244140625,
-      "recovered_halfway": true,
-      "rank_score": 206.33385517120973
-    },
     {
       "ticker": "ADANIPORTS.NS",
       "tf": "1mo",
@@ -62,6 +39,29 @@
       "current_close": 1880.0,
       "recovered_halfway": true,
       "rank_score": 78.29697218799572
+    },
+    {
+      "ticker": "TECHM.NS",
+      "tf": "1mo",
+      "bars_available": 72,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 3,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-03-01",
+      "middle_peak_date": "2026-04-01",
+      "second_bottom_date": "2026-05-01",
+      "first_bottom": 630.3223650110293,
+      "middle_peak": 740.1370932685144,
+      "second_bottom": 641.5359254750614,
+      "bottom_similarity_pct": 1.7790199248024232,
+      "bounce_from_bottom_pct": 15.369547343812147,
+      "rise_after_second_bottom_pct": 41.371663876100016,
+      "current_close": 906.9500122070312,
+      "recovered_halfway": true,
+      "rank_score": 64.96219129510973
     },
     {
       "ticker": "BAJFINANCE.NS",
@@ -467,15 +467,15 @@
       "first_bottom_date": "2026-01-01",
       "middle_peak_date": "2026-03-01",
       "second_bottom_date": "2026-04-01",
-      "first_bottom": 1569.3658569320078,
+      "first_bottom": 1569.3659781146955,
       "middle_peak": 1838.1824598321832,
       "second_bottom": 1609.3821052801468,
-      "bottom_similarity_pct": 2.549835538436383,
+      "bottom_similarity_pct": 2.549827619783328,
       "bounce_from_bottom_pct": 14.21665829397357,
       "rise_after_second_bottom_pct": 18.051519162588487,
       "current_close": 1899.9000244140625,
       "recovered_halfway": true,
-      "rank_score": 39.718341918125674
+      "rank_score": 39.71834983677873
     },
     {
       "ticker": "SBILIFE.NS",

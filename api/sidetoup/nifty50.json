@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T19:51:07.915701+00:00",
+  "updated_utc": "2026-11-29T21:38:03.132151+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -40,9 +40,9 @@
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": 118.1386970162102,
+      "prior_trend_pct": 118.13869701620958,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 251.02112393657353,
+      "recent_trend_pct": 251.02112393656478,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
       "rank_score": 0.8845676000979714
@@ -97,51 +97,51 @@
     },
     {
       "ticker": "TECHM.NS",
-      "slope": 0.01000276117343784,
-      "r2": 0.7031811909808832,
+      "slope": 0.01000276197336402,
+      "r2": 0.7031812337550043,
       "inside": 0.9615384615384616,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.07692307692307693,
-      "pos": 0.5590085865539347,
+      "pos": 0.5590085543885295,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": 68.22691742811833,
+      "annual_trend_pct": 68.2269244257125,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": 48.522940700608366,
+      "prior_trend_pct": 48.522951262032564,
       "prior_trend_type": "Ascending",
       "recent_trend_pct": -6.692209199327914,
       "recent_trend_type": "Sideways",
       "previously_descending": false,
-      "rank_score": 0.7803051214504328
+      "rank_score": 0.7803051460540339
     },
     {
       "ticker": "POWERGRID.NS",
-      "slope": -0.004999715588021474,
-      "r2": 0.733757728938524,
+      "slope": -0.004999715163318004,
+      "r2": 0.7337577106293749,
       "inside": 1.0,
       "near_upper": 0.15384615384615385,
       "near_lower": 0.05128205128205128,
-      "pos": 0.9448342170598474,
+      "pos": 0.9448341318765169,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -22.893701070414107,
+      "annual_trend_pct": -22.893699367553822,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": true,
       "action_zone": "Near Resistance",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -30.209775104518176,
+      "prior_trend_pct": -30.20978405161412,
       "prior_trend_type": "Descending",
       "recent_trend_pct": 120.27694196433063,
       "recent_trend_type": "Ascending",
       "previously_descending": true,
-      "rank_score": 0.7723954427632773
+      "rank_score": 0.7723954421270358
     }
   ]
 }
