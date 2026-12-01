@@ -10,11 +10,11 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-01T04:19:57.608344+00:00"
+    "lastUpdatedTs": "2026-12-01T09:15:46.660108+00:00"
   },
   "counts": {
     "total": 50,
-    "matched": 15
+    "matched": 14
   },
   "data": [
     {
@@ -179,29 +179,6 @@
       "rank_score": 32.448975726606456
     },
     {
-      "ticker": "SBILIFE.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 1,
-      "middle_peak_bar": 2,
-      "second_bottom_bar": 6,
-      "first_bottom_date": "2026-09-14",
-      "middle_peak_date": "2026-09-21",
-      "second_bottom_date": "2026-10-19",
-      "first_bottom": 1652.9000244140625,
-      "middle_peak": 1791.4000244140625,
-      "second_bottom": 1607.699951171875,
-      "bottom_similarity_pct": 2.8114744426807086,
-      "bounce_from_bottom_pct": 8.379212169780018,
-      "rise_after_second_bottom_pct": 15.444427217102023,
-      "current_close": 1856.0,
-      "recovered_halfway": true,
-      "rank_score": 31.01216494420133
-    },
-    {
       "ticker": "TATASTEEL.NS",
       "tf": "1wk",
       "bars_available": 120,
@@ -346,9 +323,9 @@
       "pattern_detected": true,
       "bars_used": 12,
       "pivot_strength": 1,
-      "first_bottom_bar": 6,
-      "middle_peak_bar": 9,
-      "second_bottom_bar": 10,
+      "first_bottom_bar": 5,
+      "middle_peak_bar": 8,
+      "second_bottom_bar": 9,
       "first_bottom_date": "2026-10-19",
       "middle_peak_date": "2026-11-09",
       "second_bottom_date": "2026-11-16",
@@ -357,10 +334,10 @@
       "second_bottom": 4524.0,
       "bottom_similarity_pct": 7.483962936564505,
       "bounce_from_bottom_pct": 11.772769621048852,
-      "rise_after_second_bottom_pct": 3.3443811823054816,
-      "current_close": 4675.2998046875,
+      "rise_after_second_bottom_pct": 4.221927497789567,
+      "current_close": 4715.0,
       "recovered_halfway": false,
-      "rank_score": 15.633187866789827
+      "rank_score": 16.510734182273914
     }
   ]
 }
