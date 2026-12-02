@@ -10,7 +10,7 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-02T08:19:17.620762+00:00"
+    "lastUpdatedTs": "2026-12-02T09:47:41.011632+00:00"
   },
   "counts": {
     "total": 50,
@@ -81,10 +81,10 @@
       "second_bottom": 7465.0,
       "bottom_similarity_pct": 1.9089082384460818,
       "bounce_from_bottom_pct": 6.473874465987513,
-      "rise_after_second_bottom_pct": 21.821835231078364,
-      "current_close": 9094.0,
+      "rise_after_second_bottom_pct": 22.03616878767582,
+      "current_close": 9110.0,
       "recovered_halfway": true,
-      "rank_score": 36.38680145861979
+      "rank_score": 36.60113501521725
     },
     {
       "ticker": "RELIANCE.NS",
@@ -133,6 +133,29 @@
       "rank_score": 35.73631723033181
     },
     {
+      "ticker": "AXISBANK.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 1,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-09-21",
+      "middle_peak_date": "2026-10-12",
+      "second_bottom_date": "2026-10-19",
+      "first_bottom": 1175.0,
+      "middle_peak": 1293.800048828125,
+      "second_bottom": 1196.9000244140625,
+      "bottom_similarity_pct": 1.8638318650265957,
+      "bounce_from_bottom_pct": 8.095916320287445,
+      "rise_after_second_bottom_pct": 17.837747150562393,
+      "current_close": 1410.4000244140625,
+      "recovered_halfway": true,
+      "rank_score": 34.06983160582324
+    },
+    {
       "ticker": "BAJFINANCE.NS",
       "tf": "1wk",
       "bars_available": 120,
@@ -154,29 +177,6 @@
       "current_close": 1086.0,
       "recovered_halfway": true,
       "rank_score": 32.7791737684678
-    },
-    {
-      "ticker": "AXISBANK.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 1,
-      "middle_peak_bar": 4,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-09-21",
-      "middle_peak_date": "2026-10-12",
-      "second_bottom_date": "2026-10-19",
-      "first_bottom": 1175.0,
-      "middle_peak": 1293.800048828125,
-      "second_bottom": 1196.9000244140625,
-      "bottom_similarity_pct": 1.8638318650265957,
-      "bounce_from_bottom_pct": 8.095916320287445,
-      "rise_after_second_bottom_pct": 16.216891271345606,
-      "current_close": 1391.0,
-      "recovered_halfway": true,
-      "rank_score": 32.448975726606456
     },
     {
       "ticker": "TMPV.NS",
