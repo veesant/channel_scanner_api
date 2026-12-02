@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T09:13:27.881495+00:00",
+  "updated_utc": "2026-12-02T08:19:00.741351+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -14,6 +14,28 @@
   },
   "count": 3,
   "data": [
+    {
+      "ticker": "M&M.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 3422.0,
+      "sma20": 3332.425,
+      "sma50": 3076.5799951171875,
+      "trend_ok": true,
+      "pole_bars": 10,
+      "pole_gain_pct": 13.410317985364587,
+      "pole_high": 3465.0,
+      "pole_range": 565.300048828125,
+      "flag_bars": 8,
+      "flag_range": 236.89990234375,
+      "pullback_from_pole_high_pct": 1.240981240981241,
+      "pullback_ok": true,
+      "tight_ok": true,
+      "flag_hold_ok": true,
+      "near_breakout": true,
+      "pattern": "bull_flag",
+      "rank_score": 2.5584066328411983
+    },
     {
       "ticker": "INDIGO.NS",
       "tf": "1d",
@@ -37,48 +59,26 @@
       "rank_score": 2.3760124474508277
     },
     {
-      "ticker": "HDFCLIFE.NS",
-      "tf": "1d",
-      "bars_used": 320,
-      "close": 599.5499877929688,
-      "sma20": 572.1325012207031,
-      "sma50": 552.3860009765625,
-      "trend_ok": true,
-      "pole_bars": 10,
-      "pole_gain_pct": 13.2350119491853,
-      "pole_high": 609.75,
-      "pole_range": 90.5999755859375,
-      "flag_bars": 8,
-      "flag_range": 41.449951171875,
-      "pullback_from_pole_high_pct": 1.6728187301404265,
-      "pullback_ok": true,
-      "tight_ok": true,
-      "flag_hold_ok": true,
-      "near_breakout": true,
-      "pattern": "bull_flag",
-      "rank_score": 2.3416358489019116
-    },
-    {
       "ticker": "BAJFINANCE.NS",
       "tf": "1d",
       "bars_used": 320,
-      "close": 1097.449951171875,
-      "sma20": 1071.8924926757813,
-      "sma50": 1010.33099609375,
+      "close": 1086.0,
+      "sma20": 1079.2374938964845,
+      "sma50": 1011.9269958496094,
       "trend_ok": true,
       "pole_bars": 10,
-      "pole_gain_pct": 15.577317070715207,
+      "pole_gain_pct": 10.045269173635564,
       "pole_high": 1126.9000244140625,
-      "pole_range": 164.800048828125,
+      "pole_range": 164.60003662109375,
       "flag_bars": 8,
       "flag_range": 69.8499755859375,
-      "pullback_from_pole_high_pct": 2.6133705390147823,
+      "pullback_from_pole_high_pct": 3.6294279463991206,
       "pullback_ok": true,
       "tight_ok": true,
       "flag_hold_ok": true,
-      "near_breakout": true,
+      "near_breakout": false,
       "pattern": "bull_flag",
-      "rank_score": 2.201330984439689
+      "rank_score": 1.794993713386694
     }
   ]
 }

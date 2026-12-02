@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T09:13:19.920033+00:00",
+  "updated_utc": "2026-12-02T08:27:29.597547+00:00",
   "params": {
     "tf": "1d",
     "lookback_days": 520,
@@ -30,15 +30,15 @@
       "close": 8070.0,
       "sma_fast": 20,
       "sma_slow": 50,
-      "sma_fast_now": 7757.8,
-      "sma_slow_now": 7428.65,
+      "sma_fast_now": 7800.3,
+      "sma_slow_now": 7440.05,
       "trend_ok": true,
       "recent_swing_high": 8360.0,
       "recent_swing_high_date": "2026-11-25",
       "resistance_level": 8360.0,
       "pullback_from_swing_high_pct": 3.4688995215311005,
       "had_correction": true,
-      "bars_since_swing_high": 3,
+      "bars_since_swing_high": 4,
       "correction_age_ok": true,
       "anchor_support_close": 7451.5,
       "anchor_support_date": "2026-11-13",
@@ -64,18 +64,18 @@
       "actionable_reason": "watchlist_correction",
       "priceQuality": {
         "quality_n_bars": 50,
-        "long_wick_count": 16,
+        "long_wick_count": 17,
         "max_long_wicks_allowed": 6,
         "gap_thresh_pct": 2.5,
         "gap_count": 0,
         "max_gap_count_allowed": 2,
         "max_gap_pct": 1.730239874164373,
         "max_gap_pct_allowed": 6.0,
-        "avg_volume_50": 502949,
+        "avg_volume_50": 514815,
         "price_quality_ok": false
       },
       "priceQualityOk": false,
-      "avgVolume50": 502949,
+      "avgVolume50": 514815,
       "rank_score": 2.7138865300233377
     }
   ]
