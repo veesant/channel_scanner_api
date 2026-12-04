@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T20:26:47.045583+00:00",
+  "updated_utc": "2026-12-04T19:29:32.792168+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,51 +12,29 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 2,
+  "count": 1,
   "data": [
     {
       "ticker": "SBIN.NS",
       "tf": "1d",
       "bars_used": 320,
-      "close": 1133.5,
-      "sma20": 1093.2049987792968,
-      "sma50": 1016.6659973144531,
+      "close": 1116.0,
+      "sma20": 1100.492498779297,
+      "sma50": 1019.0619970703125,
       "trend_ok": true,
       "pole_bars": 10,
-      "pole_gain_pct": 14.864862078380444,
-      "pole_high": 1160.199951171875,
-      "pole_range": 172.99993896484375,
+      "pole_gain_pct": 14.393713852325723,
+      "pole_high": 1174.9000244140625,
+      "pole_range": 184.4000244140625,
       "flag_bars": 8,
-      "flag_range": 59.7999267578125,
-      "pullback_from_pole_high_pct": 2.3013232456100665,
+      "flag_range": 68.5999755859375,
+      "pullback_from_pole_high_pct": 5.013194585933956,
       "pullback_ok": true,
       "tight_ok": true,
       "flag_hold_ok": true,
-      "near_breakout": true,
+      "near_breakout": false,
       "pattern": "bull_flag",
-      "rank_score": 2.400027957930546
-    },
-    {
-      "ticker": "M&M.NS",
-      "tf": "1d",
-      "bars_used": 320,
-      "close": 3428.199951171875,
-      "sma20": 3360.3949951171876,
-      "sma50": 3083.613994140625,
-      "trend_ok": true,
-      "pole_bars": 10,
-      "pole_gain_pct": 12.198241406874502,
-      "pole_high": 3525.89990234375,
-      "pole_range": 541.699951171875,
-      "flag_bars": 8,
-      "flag_range": 219.699951171875,
-      "pullback_from_pole_high_pct": 2.7709224276880775,
-      "pullback_ok": true,
-      "tight_ok": true,
-      "flag_hold_ok": true,
-      "near_breakout": true,
-      "pattern": "bull_flag",
-      "rank_score": 2.0103129478556703
+      "rank_score": 2.0996570727366133
     }
   ]
 }
