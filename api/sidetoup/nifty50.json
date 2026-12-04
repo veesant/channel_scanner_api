@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T19:33:54.851290+00:00",
+  "updated_utc": "2026-12-04T20:11:52.979563+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -145,27 +145,27 @@
     },
     {
       "ticker": "POWERGRID.NS",
-      "slope": -0.004936923851349797,
-      "r2": 0.72261544240585,
+      "slope": -0.004936923809257601,
+      "r2": 0.7226153853071335,
       "inside": 1.0,
       "near_upper": 0.05128205128205128,
       "near_lower": 0.05128205128205128,
-      "pos": 0.862692786122427,
+      "pos": 0.8626927935881289,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -22.64152439682382,
+      "annual_trend_pct": -22.641524227502043,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": true,
       "action_zone": "Near Resistance",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -32.93347579226879,
+      "prior_trend_pct": -32.933464877537745,
       "prior_trend_type": "Descending",
       "recent_trend_pct": 33.79619421350879,
       "recent_trend_type": "Ascending",
       "previously_descending": true,
-      "rank_score": 0.7750384425906823
+      "rank_score": 0.7750384132947539
     },
     {
       "ticker": "ADANIENT.NS",
