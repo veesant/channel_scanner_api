@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T20:11:52.979563+00:00",
+  "updated_utc": "2026-12-04T21:41:02.904766+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -42,7 +42,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -56.0937856898849,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -55.71950297882826,
+      "recent_trend_pct": -55.719502978829084,
       "recent_trend_type": "Descending",
       "previously_descending": true,
       "rank_score": 0.8974399218341622
@@ -114,7 +114,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -32.032014868467485,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": 30.07648908761229,
+      "recent_trend_pct": 30.07648908761795,
       "recent_trend_type": "Ascending",
       "previously_descending": true,
       "rank_score": 0.7983136860369787
@@ -138,7 +138,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 59.10510461679755,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": -5.05891471547365,
+      "recent_trend_pct": -5.058914715473639,
       "recent_trend_type": "Sideways",
       "previously_descending": false,
       "rank_score": 0.7961924431645395
@@ -169,15 +169,15 @@
     },
     {
       "ticker": "ADANIENT.NS",
-      "slope": -0.007921723103938051,
-      "r2": 0.6657202434763787,
+      "slope": -0.007921723103937956,
+      "r2": 0.6657202434763794,
       "inside": 0.9230769230769231,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.07692307692307693,
-      "pos": 0.46574208278017115,
+      "pos": 0.465742082780166,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -33.76290956079971,
+      "annual_trend_pct": -33.76290956079938,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
@@ -189,7 +189,7 @@
       "recent_trend_pct": -9.602312250158473,
       "recent_trend_type": "Sideways",
       "previously_descending": true,
-      "rank_score": 0.7555166826909415
+      "rank_score": 0.7555166826909423
     }
   ]
 }
