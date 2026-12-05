@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T21:42:19.460964+00:00",
+  "updated_utc": "2026-12-05T02:25:00.696105+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,29 +12,6 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 1,
-  "data": [
-    {
-      "ticker": "SBIN.NS",
-      "tf": "1d",
-      "bars_used": 320,
-      "close": 1116.0,
-      "sma20": 1100.492498779297,
-      "sma50": 1019.0619970703125,
-      "trend_ok": true,
-      "pole_bars": 10,
-      "pole_gain_pct": 14.393713852325723,
-      "pole_high": 1174.9000244140625,
-      "pole_range": 184.4000244140625,
-      "flag_bars": 8,
-      "flag_range": 68.5999755859375,
-      "pullback_from_pole_high_pct": 5.013194585933956,
-      "pullback_ok": true,
-      "tight_ok": true,
-      "flag_hold_ok": true,
-      "near_breakout": false,
-      "pattern": "bull_flag",
-      "rank_score": 2.0996570727366133
-    }
-  ]
+  "count": 0,
+  "data": []
 }
