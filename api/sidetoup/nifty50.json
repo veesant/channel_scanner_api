@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T21:32:14.098909+00:00",
+  "updated_utc": "2026-12-06T01:32:04.177937+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -42,7 +42,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -56.0937856898849,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -57.09188154097651,
+      "recent_trend_pct": -57.09188154097544,
       "recent_trend_type": "Descending",
       "previously_descending": true,
       "rank_score": 0.9003595457114094
@@ -90,22 +90,22 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -32.032014868467485,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": 17.869495786996215,
+      "recent_trend_pct": 17.869495786993596,
       "recent_trend_type": "Ascending",
       "previously_descending": true,
       "rank_score": 0.7996729003932874
     },
     {
       "ticker": "TECHM.NS",
-      "slope": 0.010330512437862661,
-      "r2": 0.7191063330569989,
+      "slope": 0.010330512437862585,
+      "r2": 0.7191063330569969,
       "inside": 0.9615384615384616,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.07692307692307693,
-      "pos": 0.5300641689995841,
+      "pos": 0.5300641689995703,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": 71.11859134301473,
+      "annual_trend_pct": 71.11859134301403,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -117,7 +117,7 @@
       "recent_trend_pct": 9.96909890826283,
       "recent_trend_type": "Sideways",
       "previously_descending": false,
-      "rank_score": 0.7911621342439257
+      "rank_score": 0.7911621342439261
     },
     {
       "ticker": "POWERGRID.NS",
@@ -136,7 +136,7 @@
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -32.93347579226879,
+      "prior_trend_pct": -32.933475792269164,
       "prior_trend_type": "Descending",
       "recent_trend_pct": 21.385412515548865,
       "recent_trend_type": "Ascending",
@@ -186,7 +186,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -32.97593064572424,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -6.484441081079839,
+      "recent_trend_pct": -6.484441081077508,
       "recent_trend_type": "Sideways",
       "previously_descending": true,
       "rank_score": 0.752231889332568
