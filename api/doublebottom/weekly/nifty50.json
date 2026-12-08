@@ -10,11 +10,11 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-08T06:38:16.670391+00:00"
+    "lastUpdatedTs": "2026-12-08T22:07:36.795476+00:00"
   },
   "counts": {
     "total": 50,
-    "matched": 12
+    "matched": 13
   },
   "data": [
     {
@@ -292,6 +292,29 @@
       "current_close": 217.39999389648438,
       "recovered_halfway": true,
       "rank_score": 20.581889236672687
+    },
+    {
+      "ticker": "TITAN.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 4,
+      "middle_peak_bar": 7,
+      "second_bottom_bar": 8,
+      "first_bottom_date": "2026-10-19",
+      "middle_peak_date": "2026-11-09",
+      "second_bottom_date": "2026-11-16",
+      "first_bottom": 4209.0,
+      "middle_peak": 5056.60009765625,
+      "second_bottom": 4524.0,
+      "bottom_similarity_pct": 7.483962936564505,
+      "bounce_from_bottom_pct": 11.772769621048852,
+      "rise_after_second_bottom_pct": 3.1918634470324934,
+      "current_close": 4668.39990234375,
+      "recovered_halfway": false,
+      "rank_score": 15.480670131516838
     }
   ]
 }
