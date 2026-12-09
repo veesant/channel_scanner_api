@@ -10,7 +10,7 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-09T00:21:19.337763+00:00"
+    "lastUpdatedTs": "2026-12-09T04:37:58.732682+00:00"
   },
   "counts": {
     "total": 50,
@@ -58,10 +58,10 @@
       "second_bottom": 2676.199951171875,
       "bottom_similarity_pct": 5.122158058083756,
       "bounce_from_bottom_pct": 12.274867573185402,
-      "rise_after_second_bottom_pct": 23.383904799568317,
-      "current_close": 3302.0,
+      "rise_after_second_bottom_pct": 24.097606989417258,
+      "current_close": 3321.10009765625,
       "recovered_halfway": true,
-      "rank_score": 40.53661431466996
+      "rank_score": 41.250316504518906
     },
     {
       "ticker": "APOLLOHOSP.NS",
@@ -110,6 +110,29 @@
       "rank_score": 33.856583341457
     },
     {
+      "ticker": "BAJFINANCE.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 1,
+      "middle_peak_bar": 2,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-09-28",
+      "middle_peak_date": "2026-10-05",
+      "second_bottom_date": "2026-10-26",
+      "first_bottom": 937.2999877929688,
+      "middle_peak": 995.7999877929688,
+      "second_bottom": 899.1500244140625,
+      "bottom_similarity_pct": 4.242891880447531,
+      "bounce_from_bottom_pct": 6.24133156533461,
+      "rise_after_second_bottom_pct": 20.99204747539214,
+      "current_close": 1087.9000244140625,
+      "recovered_halfway": true,
+      "rank_score": 32.990487160279216
+    },
+    {
       "ticker": "RELIANCE.NS",
       "tf": "1wk",
       "bars_available": 120,
@@ -131,29 +154,6 @@
       "current_close": 1327.0999755859375,
       "recovered_halfway": true,
       "rank_score": 32.221249236361494
-    },
-    {
-      "ticker": "BAJFINANCE.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 1,
-      "middle_peak_bar": 2,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-09-28",
-      "middle_peak_date": "2026-10-05",
-      "second_bottom_date": "2026-10-26",
-      "first_bottom": 937.2999877929688,
-      "middle_peak": 995.7999877929688,
-      "second_bottom": 899.1500244140625,
-      "bottom_similarity_pct": 4.242891880447531,
-      "bounce_from_bottom_pct": 6.24133156533461,
-      "rise_after_second_bottom_pct": 20.169045282973272,
-      "current_close": 1080.5,
-      "recovered_halfway": true,
-      "rank_score": 32.16748496786035
     },
     {
       "ticker": "TECHM.NS",
