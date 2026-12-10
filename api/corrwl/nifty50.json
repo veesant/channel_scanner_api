@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09T04:35:41.807023+00:00",
+  "updated_utc": "2026-12-10T01:09:25.694625+00:00",
   "params": {
     "tf": "1d",
     "lookback_days": 520,
@@ -27,18 +27,18 @@
       "ticker": "TRENT.NS",
       "tf": "1d",
       "bars_used": 320,
-      "close": 3321.10009765625,
+      "close": 3302.0,
       "sma_fast": 20,
       "sma_slow": 50,
-      "sma_fast_now": 3254.2400146484374,
-      "sma_slow_now": 3008.480009765625,
+      "sma_fast_now": 3265.3900146484375,
+      "sma_slow_now": 3019.040009765625,
       "trend_ok": true,
       "recent_swing_high": 3465.0,
       "recent_swing_high_date": "2026-12-02",
       "resistance_level": 3465.0,
-      "pullback_from_swing_high_pct": 4.15295533459596,
+      "pullback_from_swing_high_pct": 4.704184704184704,
       "had_correction": true,
-      "bars_since_swing_high": 3,
+      "bars_since_swing_high": 4,
       "correction_age_ok": true,
       "anchor_support_close": 3146.5,
       "anchor_support_date": "2026-11-18",
@@ -46,7 +46,7 @@
       "support_tolerance_pct": 1.0,
       "support_floor": 3146.5,
       "support_floor_adj": 3115.035,
-      "correction_close_low": 3321.10009765625,
+      "correction_close_low": 3302.0,
       "support_held": true,
       "close_above_sma_fast": true,
       "rebound_ok": false,
@@ -60,23 +60,23 @@
       "uptrend_actionable": true,
       "watchlist_correction": true,
       "actionable_after_correction": true,
-      "dist_to_support": 0.055490258273081204,
+      "dist_to_support": 0.0494199904655967,
       "actionable_reason": "watchlist_correction",
       "priceQuality": {
         "quality_n_bars": 50,
-        "long_wick_count": 18,
+        "long_wick_count": 19,
         "max_long_wicks_allowed": 6,
         "gap_thresh_pct": 2.5,
         "gap_count": 2,
         "max_gap_count_allowed": 2,
         "max_gap_pct": 8.527131782945736,
         "max_gap_pct_allowed": 6.0,
-        "avg_volume_50": 1094291,
+        "avg_volume_50": 1091599,
         "price_quality_ok": false
       },
       "priceQualityOk": false,
-      "avgVolume50": 1094291,
-      "rank_score": 2.909805275186515
+      "avgVolume50": 1091599,
+      "rank_score": 2.970998479952874
     }
   ]
 }
