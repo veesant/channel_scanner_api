@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T04:41:34.809170+00:00",
+  "updated_utc": "2026-12-10T08:46:14.535012+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,29 +12,6 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 1,
-  "data": [
-    {
-      "ticker": "MAXHEALTH.NS",
-      "tf": "1d",
-      "bars_used": 320,
-      "close": 1072.199951171875,
-      "sma20": 1037.1200073242187,
-      "sma50": 950.42900390625,
-      "trend_ok": true,
-      "pole_bars": 10,
-      "pole_gain_pct": 14.260806715402344,
-      "pole_high": 1102.0999755859375,
-      "pole_range": 183.199951171875,
-      "flag_bars": 8,
-      "flag_range": 91.4000244140625,
-      "pullback_from_pole_high_pct": 2.7130047251989082,
-      "pullback_ok": true,
-      "tight_ok": true,
-      "flag_hold_ok": true,
-      "near_breakout": true,
-      "pattern": "bull_flag",
-      "rank_score": 1.9771911554014836
-    }
-  ]
+  "count": 0,
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T04:40:14.728601+00:00",
+  "updated_utc": "2026-12-10T08:46:02.640237+00:00",
   "params": {
     "tf": "1d",
     "lookback_days": 520,
@@ -21,7 +21,7 @@
     "only_actionable": false,
     "only_watchlist": true
   },
-  "count": 2,
+  "count": 3,
   "data": [
     {
       "ticker": "TRENT.NS",
@@ -132,6 +132,61 @@
       "priceQualityOk": false,
       "avgVolume50": 22550144,
       "rank_score": 2.9038657850391107
+    },
+    {
+      "ticker": "AXISBANK.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 1418.300048828125,
+      "sma_fast": 20,
+      "sma_slow": 50,
+      "sma_fast_now": 1393.1650085449219,
+      "sma_slow_now": 1301.6419995117187,
+      "trend_ok": true,
+      "recent_swing_high": 1462.699951171875,
+      "recent_swing_high_date": "2026-12-04",
+      "resistance_level": 1462.699951171875,
+      "pullback_from_swing_high_pct": 3.0354757520965268,
+      "had_correction": true,
+      "bars_since_swing_high": 3,
+      "correction_age_ok": true,
+      "anchor_support_close": 1380.0,
+      "anchor_support_date": "2026-11-27",
+      "support_level": 1380.0,
+      "support_tolerance_pct": 1.0,
+      "support_floor": 1380.0,
+      "support_floor_adj": 1366.2,
+      "correction_close_low": 1418.300048828125,
+      "support_held": true,
+      "close_above_sma_fast": true,
+      "rebound_ok": false,
+      "uptrend_window_used": 50,
+      "uptrend_hh_count": 3,
+      "uptrend_hl_count": 4,
+      "uptrend_pivot_highs": 6,
+      "uptrend_pivot_lows": 5,
+      "uptrend_overall_up": true,
+      "uptrend_ok": true,
+      "uptrend_actionable": true,
+      "watchlist_correction": true,
+      "actionable_after_correction": true,
+      "dist_to_support": 0.027753658571105073,
+      "actionable_reason": "watchlist_correction",
+      "priceQuality": {
+        "quality_n_bars": 50,
+        "long_wick_count": 16,
+        "max_long_wicks_allowed": 6,
+        "gap_thresh_pct": 2.5,
+        "gap_count": 0,
+        "max_gap_count_allowed": 2,
+        "max_gap_pct": 1.9457345415455427,
+        "max_gap_pct_allowed": 6.0,
+        "avg_volume_50": 7491411,
+        "price_quality_ok": false
+      },
+      "priceQualityOk": false,
+      "avgVolume50": 7491411,
+      "rank_score": 2.725793916638548
     }
   ]
 }
