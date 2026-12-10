@@ -10,7 +10,7 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-10T02:04:26.321599+00:00"
+    "lastUpdatedTs": "2026-12-10T04:36:11.185135+00:00"
   },
   "counts": {
     "total": 50,
@@ -242,10 +242,10 @@
       "second_bottom": 1624.800048828125,
       "bottom_similarity_pct": 0.9662697378177993,
       "bounce_from_bottom_pct": 29.137458092045108,
-      "rise_after_second_bottom_pct": 12.690789326390972,
-      "current_close": 1831.0,
+      "rise_after_second_bottom_pct": 12.893894245701206,
+      "current_close": 1834.300048828125,
       "recovered_halfway": false,
-      "rank_score": 48.86197768061828
+      "rank_score": 49.065082599928516
     },
     {
       "ticker": "AXISBANK.NS",
@@ -265,10 +265,10 @@
       "second_bottom": 1175.0,
       "bottom_similarity_pct": 2.226042219801287,
       "bounce_from_bottom_pct": 19.065622807608733,
-      "rise_after_second_bottom_pct": 20.70638713430851,
-      "current_close": 1418.300048828125,
+      "rise_after_second_bottom_pct": 21.4468085106383,
+      "current_close": 1427.0,
       "recovered_halfway": true,
-      "rank_score": 47.54596772211596
+      "rank_score": 48.286389098445746
     },
     {
       "ticker": "EICHERMOT.NS",
@@ -357,10 +357,10 @@
       "second_bottom": 1726.300048828125,
       "bottom_similarity_pct": 0.43240086817966206,
       "bounce_from_bottom_pct": 17.650462987515777,
-      "rise_after_second_bottom_pct": 17.644671666012577,
-      "current_close": 2030.9000244140625,
+      "rise_after_second_bottom_pct": 17.81266241686908,
+      "current_close": 2033.800048828125,
       "recovered_halfway": true,
-      "rank_score": 44.862733785348695
+      "rank_score": 45.0307245362052
     },
     {
       "ticker": "ULTRACEMCO.NS",
@@ -380,10 +380,10 @@
       "second_bottom": 10426.0,
       "bottom_similarity_pct": 0.631538214007654,
       "bounce_from_bottom_pct": 16.652514055681173,
-      "rise_after_second_bottom_pct": 17.35085363514291,
-      "current_close": 12235.0,
+      "rise_after_second_bottom_pct": 18.04143487435258,
+      "current_close": 12307.0,
       "recovered_halfway": true,
-      "rank_score": 43.37182947681643
+      "rank_score": 44.06241071602609
     },
     {
       "ticker": "TITAN.NS",
@@ -426,10 +426,10 @@
       "second_bottom": 9637.0,
       "bottom_similarity_pct": 1.4314282707083463,
       "bounce_from_bottom_pct": 29.397115284839682,
-      "rise_after_second_bottom_pct": 6.921241050119331,
-      "current_close": 10304.0,
+      "rise_after_second_bottom_pct": 6.360900695237107,
+      "current_close": 10250.0,
       "recovered_halfway": false,
-      "rank_score": 42.88692806425067
+      "rank_score": 42.32658770936844
     },
     {
       "ticker": "SUNPHARMA.NS",
@@ -449,10 +449,10 @@
       "second_bottom": 1719.0999755859375,
       "bottom_similarity_pct": 1.92588218096639,
       "bounce_from_bottom_pct": 16.81833662004769,
-      "rise_after_second_bottom_pct": 12.68105421999654,
-      "current_close": 1937.0999755859375,
+      "rise_after_second_bottom_pct": 11.6863490935475,
+      "current_close": 1920.0,
       "recovered_halfway": true,
-      "rank_score": 37.57350865907784
+      "rank_score": 36.5788035326288
     },
     {
       "ticker": "JSWSTEEL.NS",
@@ -478,6 +478,29 @@
       "rank_score": 34.360364659610894
     },
     {
+      "ticker": "TATACONSUM.NS",
+      "tf": "1mo",
+      "bars_available": 73,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 3,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-04-01",
+      "middle_peak_date": "2026-05-01",
+      "second_bottom_date": "2026-06-01",
+      "first_bottom": 998.7488912408094,
+      "middle_peak": 1282.699951171875,
+      "second_bottom": 1065.0999755859375,
+      "bottom_similarity_pct": 6.6434200755603285,
+      "bounce_from_bottom_pct": 20.43000474826135,
+      "rise_after_second_bottom_pct": 8.421751506739197,
+      "current_close": 1154.800048828125,
+      "recovered_halfway": false,
+      "rank_score": 30.208336179440217
+    },
+    {
       "ticker": "SBILIFE.NS",
       "tf": "1mo",
       "bars_available": 73,
@@ -499,29 +522,6 @@
       "current_close": 1817.4000244140625,
       "recovered_halfway": true,
       "rank_score": 29.898035613563895
-    },
-    {
-      "ticker": "TATACONSUM.NS",
-      "tf": "1mo",
-      "bars_available": 73,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 3,
-      "middle_peak_bar": 4,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-04-01",
-      "middle_peak_date": "2026-05-01",
-      "second_bottom_date": "2026-06-01",
-      "first_bottom": 998.7488912408094,
-      "middle_peak": 1282.699951171875,
-      "second_bottom": 1065.0999755859375,
-      "bottom_similarity_pct": 6.6434200755603285,
-      "bounce_from_bottom_pct": 20.43000474826135,
-      "rise_after_second_bottom_pct": 7.548589452349999,
-      "current_close": 1145.5,
-      "recovered_halfway": false,
-      "rank_score": 29.33517412505102
     },
     {
       "ticker": "RELIANCE.NS",
