@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T08:46:14.535012+00:00",
+  "updated_utc": "2026-12-11T04:09:33.002229+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,6 +12,29 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "ticker": "MARUTI.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 13659.0,
+      "sma20": 13495.1,
+      "sma50": 12405.3,
+      "trend_ok": true,
+      "pole_bars": 10,
+      "pole_gain_pct": 10.412854983692627,
+      "pole_high": 14333.0,
+      "pole_range": 1798.0,
+      "flag_bars": 8,
+      "flag_range": 685.0,
+      "pullback_from_pole_high_pct": 4.70243494034745,
+      "pullback_ok": true,
+      "tight_ok": true,
+      "flag_hold_ok": true,
+      "near_breakout": false,
+      "pattern": "bull_flag",
+      "rank_score": 1.8856779735079534
+    }
+  ]
 }
