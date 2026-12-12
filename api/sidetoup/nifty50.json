@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T03:53:50.368838+00:00",
+  "updated_utc": "2026-12-12T04:45:05.059135+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -73,15 +73,15 @@
     },
     {
       "ticker": "KOTAKBANK.NS",
-      "slope": 0.011974977043832272,
-      "r2": 0.8130316357583474,
+      "slope": 0.011974977043832432,
+      "r2": 0.8130316357583476,
       "inside": 1.0,
       "near_upper": 0.11538461538461539,
       "near_lower": 0.038461538461538464,
-      "pos": 0.619413509440722,
+      "pos": 0.6194135094407272,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": 86.39517044152696,
+      "annual_trend_pct": 86.39517044152849,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -90,10 +90,10 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 46.710285766180036,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 115.26083356873866,
+      "recent_trend_pct": 115.2608335687312,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
-      "rank_score": 0.8445744669351015
+      "rank_score": 0.8445744669351011
     },
     {
       "ticker": "ADANIENT.NS",
@@ -138,7 +138,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -27.07716694106064,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -83.26922809397892,
+      "recent_trend_pct": -83.26922809397877,
       "recent_trend_type": "Descending",
       "previously_descending": true,
       "rank_score": 0.8138413462256329
@@ -162,7 +162,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 62.51494707888916,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 60.39073507211894,
+      "recent_trend_pct": 60.390735072112946,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
       "rank_score": 0.7811781474413917
