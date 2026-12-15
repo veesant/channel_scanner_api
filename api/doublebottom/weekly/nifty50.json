@@ -10,7 +10,7 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-15T08:10:11.051091+00:00"
+    "lastUpdatedTs": "2026-12-15T09:08:30.493132+00:00"
   },
   "counts": {
     "total": 50,
@@ -47,9 +47,9 @@
       "pattern_detected": true,
       "bars_used": 12,
       "pivot_strength": 1,
-      "first_bottom_bar": 2,
-      "middle_peak_bar": 3,
-      "second_bottom_bar": 4,
+      "first_bottom_bar": 1,
+      "middle_peak_bar": 2,
+      "second_bottom_bar": 3,
       "first_bottom_date": "2026-10-05",
       "middle_peak_date": "2026-10-12",
       "second_bottom_date": "2026-10-19",
@@ -58,10 +58,10 @@
       "second_bottom": 7465.0,
       "bottom_similarity_pct": 1.9089082384460818,
       "bounce_from_bottom_pct": 6.473874465987513,
-      "rise_after_second_bottom_pct": 25.38513060951105,
-      "current_close": 9360.0,
+      "rise_after_second_bottom_pct": 26.456798392498328,
+      "current_close": 9440.0,
       "recovered_halfway": true,
-      "rank_score": 39.950096837052484
+      "rank_score": 41.02176462003976
     },
     {
       "ticker": "RELIANCE.NS",
