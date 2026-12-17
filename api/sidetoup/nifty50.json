@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T18:45:45.627044+00:00",
+  "updated_utc": "2026-12-17T23:19:47.494208+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -145,27 +145,27 @@
     },
     {
       "ticker": "ONGC.NS",
-      "slope": -0.007127057560917827,
-      "r2": 0.7569345593654377,
+      "slope": -0.0071270585245839365,
+      "r2": 0.7569345931546263,
       "inside": 0.9487179487179487,
       "near_upper": 0.07692307692307693,
       "near_lower": 0.05128205128205128,
-      "pos": 0.6719157259534111,
+      "pos": 0.6719157879303372,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -30.96848131604768,
+      "annual_trend_pct": -30.968484775261018,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -18.983319132128496,
+      "prior_trend_pct": -18.9833162805387,
       "prior_trend_type": "Descending",
       "recent_trend_pct": -36.437158721705785,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.7907628865745573
+      "rank_score": 0.7907628972714589
     }
   ]
 }
