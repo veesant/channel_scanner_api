@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T16:59:15.484244+00:00",
+  "updated_utc": "2026-12-17T17:26:16.082325+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -145,51 +145,51 @@
     },
     {
       "ticker": "ONGC.NS",
-      "slope": -0.007109348609877249,
-      "r2": 0.7553072930967463,
+      "slope": -0.0071093476462111916,
+      "r2": 0.7553072592374801,
       "inside": 0.9487179487179487,
       "near_upper": 0.07692307692307693,
       "near_lower": 0.05128205128205128,
-      "pos": 0.6940727295339403,
+      "pos": 0.6940726687607556,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -30.904883297131814,
+      "annual_trend_pct": -30.904879834731545,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -18.9833162805387,
+      "prior_trend_pct": -18.983319132128496,
       "prior_trend_type": "Descending",
       "recent_trend_pct": -34.22535180934949,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.7877335530821585
+      "rank_score": 0.7877335422298439
     },
     {
       "ticker": "POWERGRID.NS",
-      "slope": -0.004752373413333695,
-      "r2": 0.6890147117799714,
+      "slope": -0.004752373657141298,
+      "r2": 0.6890146991850741,
       "inside": 1.0,
       "near_upper": 0.05128205128205128,
       "near_lower": 0.05128205128205128,
-      "pos": 0.9140868377586087,
+      "pos": 0.9140868769784454,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -21.895570694609955,
+      "annual_trend_pct": -21.89557168481754,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": true,
       "action_zone": "Near Resistance",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -28.78861948335726,
+      "prior_trend_pct": -28.78860994799124,
       "prior_trend_type": "Descending",
       "recent_trend_pct": 19.177884384226207,
       "recent_trend_type": "Ascending",
       "previously_descending": true,
-      "rank_score": 0.7530986721141248
+      "rank_score": 0.7530986618946925
     }
   ]
 }
