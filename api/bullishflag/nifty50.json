@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T23:23:18.514350+00:00",
+  "updated_utc": "2026-12-18T16:43:23.882905+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,6 +12,29 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "ticker": "HINDUNILVR.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 2167.0,
+      "sma20": 2161.170001220703,
+      "sma50": 1998.9478515625,
+      "trend_ok": true,
+      "pole_bars": 10,
+      "pole_gain_pct": 10.341237644620312,
+      "pole_high": 2227.89990234375,
+      "pole_range": 212.2999267578125,
+      "flag_bars": 8,
+      "flag_range": 120.199951171875,
+      "pullback_from_pole_high_pct": 2.7335116034469644,
+      "pullback_ok": true,
+      "tight_ok": true,
+      "flag_hold_ok": true,
+      "near_breakout": true,
+      "pattern": "bull_flag",
+      "rank_score": 1.66225818210158
+    }
+  ]
 }
