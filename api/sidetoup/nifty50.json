@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T18:02:22.115275+00:00",
+  "updated_utc": "2026-12-19T22:48:26.847696+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -42,7 +42,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -52.45827880815529,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -55.81792821444462,
+      "recent_trend_pct": -55.817928214445736,
       "recent_trend_type": "Descending",
       "previously_descending": true,
       "rank_score": 0.8908569346246582
@@ -64,7 +64,7 @@
       "action_zone": "Near Support",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -41.655427713848994,
+      "prior_trend_pct": -41.65542771384834,
       "prior_trend_type": "Descending",
       "recent_trend_pct": -72.84047726417668,
       "recent_trend_type": "Descending",
@@ -73,15 +73,15 @@
     },
     {
       "ticker": "KOTAKBANK.NS",
-      "slope": 0.013073398893370846,
-      "r2": 0.8527293177756371,
+      "slope": 0.013073398893370749,
+      "r2": 0.852729317775637,
       "inside": 0.9615384615384616,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.07692307692307693,
-      "pos": 0.603625850822159,
+      "pos": 0.6036258508221698,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": 97.35160373863363,
+      "annual_trend_pct": 97.3516037386326,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -90,10 +90,10 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 61.12992343477492,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 82.6569740496709,
+      "recent_trend_pct": 82.65697404966907,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
-      "rank_score": 0.8506174584209872
+      "rank_score": 0.8506174584209861
     },
     {
       "ticker": "TATASTEEL.NS",
@@ -145,27 +145,27 @@
     },
     {
       "ticker": "ONGC.NS",
-      "slope": -0.007082669979120848,
-      "r2": 0.7526778527199176,
+      "slope": -0.007082669015454791,
+      "r2": 0.7526778187229188,
       "inside": 0.9487179487179487,
       "near_upper": 0.07692307692307693,
       "near_lower": 0.05128205128205128,
-      "pos": 0.7271909484464506,
+      "pos": 0.727190889540294,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -30.808961895682362,
+      "annual_trend_pct": -30.80895842847542,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -18.9833162805387,
+      "prior_trend_pct": -18.983319132128496,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -30.747285149059845,
+      "recent_trend_pct": -30.747285149061565,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.7831070110024932
+      "rank_score": 0.7831069998946095
     },
     {
       "ticker": "POWERGRID.NS",
