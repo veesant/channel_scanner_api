@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T17:45:28.944338+00:00",
+  "updated_utc": "2026-12-22T18:29:51.760811+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -25,15 +25,15 @@
   "data": [
     {
       "ticker": "TMPV.NS",
-      "slope": -0.013050919639461029,
+      "slope": -0.013050919639460982,
       "r2": 0.8985756959285803,
       "inside": 1.0,
       "near_upper": 0.11538461538461539,
       "near_lower": 0.038461538461538464,
-      "pos": 0.49282965987110283,
+      "pos": 0.49282965987109617,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -49.26975075490676,
+      "annual_trend_pct": -49.26975075490664,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
@@ -45,7 +45,7 @@
       "recent_trend_pct": -34.53413245857004,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.90000488197718
+      "rank_score": 0.9000048819771806
     },
     {
       "ticker": "KOTAKBANK.NS",
@@ -88,9 +88,9 @@
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": 73.46053915116701,
+      "prior_trend_pct": 73.46053915116704,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 284.6856986860934,
+      "recent_trend_pct": 284.68569868608625,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
       "rank_score": 0.8531094427838312
@@ -138,34 +138,34 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -19.576420936218575,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -31.841843489984655,
+      "recent_trend_pct": -31.841843489985333,
       "recent_trend_type": "Descending",
       "previously_descending": true,
       "rank_score": 0.7748033165415561
     },
     {
       "ticker": "POWERGRID.NS",
-      "slope": -0.004633729337448071,
-      "r2": 0.6650460812311447,
+      "slope": -0.004633729140566485,
+      "r2": 0.6650461022620344,
       "inside": 1.0,
       "near_upper": 0.05128205128205128,
       "near_lower": 0.07692307692307693,
-      "pos": 0.935925074785803,
+      "pos": 0.9359250493116961,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -21.412216555468277,
+      "annual_trend_pct": -21.412215750898923,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": true,
       "action_zone": "Near Resistance",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -27.54131669757609,
+      "prior_trend_pct": -27.541328285991106,
       "prior_trend_type": "Descending",
       "recent_trend_pct": -2.296064850566193,
       "recent_trend_type": "Sideways",
       "previously_descending": true,
-      "rank_score": 0.7389305331369921
+      "rank_score": 0.7389305461998477
     }
   ]
 }
