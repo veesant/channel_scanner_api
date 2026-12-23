@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T00:10:27.736486+00:00",
+  "updated_utc": "2026-12-23T17:44:22.882625+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,6 +12,29 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "ticker": "ETERNAL.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 397.95001220703125,
+      "sma20": 389.8500030517578,
+      "sma50": 361.2740020751953,
+      "trend_ok": true,
+      "pole_bars": 10,
+      "pole_gain_pct": 12.024791707020489,
+      "pole_high": 410.0,
+      "pole_range": 49.20001220703125,
+      "flag_bars": 8,
+      "flag_range": 19.5,
+      "pullback_from_pole_high_pct": 2.939021412919207,
+      "pullback_ok": true,
+      "tight_ok": true,
+      "flag_hold_ok": true,
+      "near_breakout": true,
+      "pattern": "bull_flag",
+      "rank_score": 1.9609968392475836
+    }
+  ]
 }
