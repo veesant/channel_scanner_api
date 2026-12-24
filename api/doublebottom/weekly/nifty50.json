@@ -10,36 +10,13 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2026-12-23T23:56:31.210521+00:00"
+    "lastUpdatedTs": "2026-12-24T17:30:23.392591+00:00"
   },
   "counts": {
     "total": 50,
     "matched": 7
   },
   "data": [
-    {
-      "ticker": "TECHM.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 3,
-      "middle_peak_bar": 4,
-      "second_bottom_bar": 6,
-      "first_bottom_date": "2026-10-26",
-      "middle_peak_date": "2026-11-02",
-      "second_bottom_date": "2026-11-16",
-      "first_bottom": 866.5999755859375,
-      "middle_peak": 930.0,
-      "second_bottom": 849.25,
-      "bottom_similarity_pct": 2.042976224425964,
-      "bounce_from_bottom_pct": 7.315950403898362,
-      "rise_after_second_bottom_pct": 11.951722107742127,
-      "current_close": 950.75,
-      "recovered_halfway": true,
-      "rank_score": 27.224696287214528
-    },
     {
       "ticker": "RELIANCE.NS",
       "tf": "1wk",
@@ -64,7 +41,7 @@
       "rank_score": 24.229928144306182
     },
     {
-      "ticker": "TCS.NS",
+      "ticker": "TECHM.NS",
       "tf": "1wk",
       "bars_available": 120,
       "pattern_detected": true,
@@ -76,38 +53,15 @@
       "first_bottom_date": "2026-10-26",
       "middle_peak_date": "2026-11-02",
       "second_bottom_date": "2026-11-16",
-      "first_bottom": 2408.199951171875,
-      "middle_peak": 2565.0,
-      "second_bottom": 2317.0,
-      "bottom_similarity_pct": 3.9361221912764353,
-      "bounce_from_bottom_pct": 6.511089278605091,
-      "rise_after_second_bottom_pct": 9.32239965472594,
-      "current_close": 2533.0,
+      "first_bottom": 866.5999755859375,
+      "middle_peak": 930.0,
+      "second_bottom": 849.25,
+      "bottom_similarity_pct": 2.042976224425964,
+      "bounce_from_bottom_pct": 7.315950403898362,
+      "rise_after_second_bottom_pct": 8.81365623620106,
+      "current_close": 924.0999755859375,
       "recovered_halfway": true,
-      "rank_score": 21.897366742054594
-    },
-    {
-      "ticker": "WIPRO.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 6,
-      "middle_peak_bar": 9,
-      "second_bottom_bar": 10,
-      "first_bottom_date": "2026-11-16",
-      "middle_peak_date": "2026-12-07",
-      "second_bottom_date": "2026-12-14",
-      "first_bottom": 180.25,
-      "middle_peak": 205.1699981689453,
-      "second_bottom": 183.72999572753906,
-      "bottom_similarity_pct": 1.930649502102115,
-      "bounce_from_bottom_pct": 11.669298938645015,
-      "rise_after_second_bottom_pct": 3.0588420544627413,
-      "current_close": 189.35000610351562,
-      "recovered_halfway": false,
-      "rank_score": 20.79749149100564
+      "rank_score": 24.08663041567346
     },
     {
       "ticker": "TITAN.NS",
@@ -127,10 +81,33 @@
       "second_bottom": 4524.0,
       "bottom_similarity_pct": 7.483962936564505,
       "bounce_from_bottom_pct": 11.772769621048852,
-      "rise_after_second_bottom_pct": 6.10079575596817,
-      "current_close": 4800.0,
+      "rise_after_second_bottom_pct": 7.095490716180371,
+      "current_close": 4845.0,
       "recovered_halfway": true,
-      "rank_score": 20.389602440452514
+      "rank_score": 21.384297400664718
+    },
+    {
+      "ticker": "TCS.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 3,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 6,
+      "first_bottom_date": "2026-10-26",
+      "middle_peak_date": "2026-11-02",
+      "second_bottom_date": "2026-11-16",
+      "first_bottom": 2408.199951171875,
+      "middle_peak": 2565.0,
+      "second_bottom": 2317.0,
+      "bottom_similarity_pct": 3.9361221912764353,
+      "bounce_from_bottom_pct": 6.511089278605091,
+      "rise_after_second_bottom_pct": 7.8981441519205875,
+      "current_close": 2500.0,
+      "recovered_halfway": true,
+      "rank_score": 20.473111239249242
     },
     {
       "ticker": "HINDALCO.NS",
@@ -150,10 +127,10 @@
       "second_bottom": 879.2999877929688,
       "bottom_similarity_pct": 3.3133607115447306,
       "bounce_from_bottom_pct": 10.502676891067757,
-      "rise_after_second_bottom_pct": 4.799273603193458,
-      "current_close": 921.5,
+      "rise_after_second_bottom_pct": 4.372797991677478,
+      "current_close": 917.75,
       "recovered_halfway": false,
-      "rank_score": 19.988589782716485
+      "rank_score": 19.562114171200506
     },
     {
       "ticker": "BAJAJFINSV.NS",
@@ -173,10 +150,33 @@
       "second_bottom": 1746.0,
       "bottom_similarity_pct": 7.459376386607667,
       "bounce_from_bottom_pct": 13.974799541809851,
-      "rise_after_second_bottom_pct": 4.0664375715922105,
-      "current_close": 1817.0,
+      "rise_after_second_bottom_pct": 4.576175510541953,
+      "current_close": 1825.9000244140625,
       "recovered_halfway": false,
-      "rank_score": 18.581860726794396
+      "rank_score": 19.091598665744137
+    },
+    {
+      "ticker": "GRASIM.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 2,
+      "middle_peak_bar": 4,
+      "second_bottom_bar": 9,
+      "first_bottom_date": "2026-10-19",
+      "middle_peak_date": "2026-11-02",
+      "second_bottom_date": "2026-12-07",
+      "first_bottom": 2828.199951171875,
+      "middle_peak": 3250.0,
+      "second_bottom": 3006.199951171875,
+      "bottom_similarity_pct": 6.293755854364011,
+      "bounce_from_bottom_pct": 8.109907949838368,
+      "rise_after_second_bottom_pct": 3.220013651799524,
+      "current_close": 3103.0,
+      "recovered_halfway": false,
+      "rank_score": 13.036165747273882
     }
   ]
 }
