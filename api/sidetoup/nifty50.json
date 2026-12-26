@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T17:07:01.705289+00:00",
+  "updated_utc": "2026-12-26T18:30:26.753987+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -121,27 +121,27 @@
     },
     {
       "ticker": "ONGC.NS",
-      "slope": -0.0069186068382955735,
-      "r2": 0.739211968799373,
+      "slope": -0.006918607845541121,
+      "r2": 0.7392120056238335,
       "inside": 0.9487179487179487,
       "near_upper": 0.07692307692307693,
       "near_lower": 0.05128205128205128,
-      "pos": 0.7272924202168249,
+      "pos": 0.7272924814945445,
       "k": 2.0,
       "lookback": 39.0,
-      "annual_trend_pct": -30.21614841186131,
+      "annual_trend_pct": -30.21615206691385,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": -19.576428623040222,
+      "prior_trend_pct": -19.576420936218575,
       "prior_trend_type": "Descending",
       "recent_trend_pct": -32.999658052682356,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.7763639218651834
+      "rank_score": 0.7763639341496418
     },
     {
       "ticker": "POWERGRID.NS",
@@ -162,7 +162,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -27.54131669757609,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -4.03989877024491,
+      "recent_trend_pct": -4.039898770247296,
       "recent_trend_type": "Sideways",
       "previously_descending": true,
       "rank_score": 0.7413617345785126
@@ -184,7 +184,7 @@
       "action_zone": "Mid Channel",
       "prior_trend_weeks": 20,
       "recent_trend_weeks": 6,
-      "prior_trend_pct": 73.46053915116701,
+      "prior_trend_pct": 73.46053915116704,
       "prior_trend_type": "Ascending",
       "recent_trend_pct": 355.87037931872175,
       "recent_trend_type": "Ascending",
