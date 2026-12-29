@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T18:29:30.928762+00:00",
+  "updated_utc": "2026-12-29T19:25:27.550411+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -25,15 +25,15 @@
   "data": [
     {
       "ticker": "KOTAKBANK.NS",
-      "slope": 0.014308696747679598,
-      "r2": 0.9179960546386811,
+      "slope": 0.01432111070563109,
+      "r2": 0.9183362142195366,
       "inside": 0.9615384615384616,
       "near_upper": 0.07692307692307693,
       "near_lower": 0.07692307692307693,
-      "pos": 0.2989834288526595,
+      "pos": 0.3082038069081171,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": 110.44459606080399,
+      "annual_trend_pct": 110.58048733581214,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -42,22 +42,22 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 101.90724995042135,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 6.604914365337722,
+      "recent_trend_pct": 7.761355891996824,
       "recent_trend_type": "Sideways",
       "previously_descending": false,
-      "rank_score": 0.9137150690494592
+      "rank_score": 0.9129631110343412
     },
     {
       "ticker": "TMPV.NS",
-      "slope": -0.01318651324942128,
-      "r2": 0.9008066031806611,
+      "slope": -0.013107389539329103,
+      "r2": 0.8994827150252335,
       "inside": 1.0,
       "near_upper": 0.11538461538461539,
       "near_lower": 0.038461538461538464,
-      "pos": 0.5009044521511786,
+      "pos": 0.5599272233594695,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -49.62618496971414,
+      "annual_trend_pct": -49.418498323204076,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
@@ -66,22 +66,22 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -50.618624386276444,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -41.194651907406396,
+      "recent_trend_pct": -37.00832264545334,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.9003128563752126
+      "rank_score": 0.8937486351766697
     },
     {
       "ticker": "ADANIENT.NS",
-      "slope": -0.012078786022757844,
-      "r2": 0.836965347231395,
+      "slope": -0.012050418892346825,
+      "r2": 0.8375221841768145,
       "inside": 0.9615384615384616,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.038461538461538464,
-      "pos": 0.15536131810168047,
+      "pos": 0.1713128228104004,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -46.63936441472598,
+      "annual_trend_pct": -46.56059455101893,
       "trend_type": "Descending",
       "near_support": true,
       "near_resistance": false,
@@ -90,22 +90,22 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -41.95815372570999,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -83.76065555486998,
+      "recent_trend_pct": -83.35529652825406,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.8875619264209141
+      "rank_score": 0.8862451944227518
     },
     {
       "ticker": "ETERNAL.NS",
-      "slope": 0.009608639135468795,
-      "r2": 0.7143032909956288,
+      "slope": 0.009607582882643979,
+      "r2": 0.7143025119557891,
       "inside": 0.9615384615384616,
       "near_upper": 0.09615384615384616,
       "near_lower": 0.038461538461538464,
-      "pos": 0.7620136644927932,
+      "pos": 0.7608232004810416,
       "k": 2.0,
       "lookback": 52.0,
-      "annual_trend_pct": 64.81430584709986,
+      "annual_trend_pct": 64.80525364574059,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -114,10 +114,10 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 73.05710128939931,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 291.223424098531,
+      "recent_trend_pct": 289.81593964459086,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
-      "rank_score": 0.7655656636639198
+      "rank_score": 0.7656843205451751
     }
   ]
 }
