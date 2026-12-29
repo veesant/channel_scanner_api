@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T19:25:27.550411+00:00",
+  "updated_utc": "2026-12-29T20:59:34.967321+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -49,15 +49,15 @@
     },
     {
       "ticker": "TMPV.NS",
-      "slope": -0.013107389539329103,
-      "r2": 0.8994827150252335,
+      "slope": -0.013107389539329007,
+      "r2": 0.8994827150252337,
       "inside": 1.0,
       "near_upper": 0.11538461538461539,
       "near_lower": 0.038461538461538464,
-      "pos": 0.5599272233594695,
+      "pos": 0.5599272233594629,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -49.418498323204076,
+      "annual_trend_pct": -49.41849832320383,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
@@ -69,19 +69,19 @@
       "recent_trend_pct": -37.00832264545334,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.8937486351766697
+      "rank_score": 0.8937486351766706
     },
     {
       "ticker": "ADANIENT.NS",
-      "slope": -0.012050418892346825,
-      "r2": 0.8375221841768145,
+      "slope": -0.012050418892346967,
+      "r2": 0.8375221841768155,
       "inside": 0.9615384615384616,
       "near_upper": 0.038461538461538464,
       "near_lower": 0.038461538461538464,
-      "pos": 0.1713128228104004,
+      "pos": 0.17131282281041132,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -46.56059455101893,
+      "annual_trend_pct": -46.56059455101933,
       "trend_type": "Descending",
       "near_support": true,
       "near_resistance": false,
@@ -90,22 +90,22 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": -41.95815372570999,
       "prior_trend_type": "Descending",
-      "recent_trend_pct": -83.35529652825406,
+      "recent_trend_pct": -83.35529652825365,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.8862451944227518
+      "rank_score": 0.8862451944227512
     },
     {
       "ticker": "ETERNAL.NS",
-      "slope": 0.009607582882643979,
-      "r2": 0.7143025119557891,
+      "slope": 0.009607582882644012,
+      "r2": 0.7143025119557888,
       "inside": 0.9615384615384616,
       "near_upper": 0.09615384615384616,
       "near_lower": 0.038461538461538464,
       "pos": 0.7608232004810416,
       "k": 2.0,
       "lookback": 52.0,
-      "annual_trend_pct": 64.80525364574059,
+      "annual_trend_pct": 64.80525364574088,
       "trend_type": "Ascending",
       "near_support": false,
       "near_resistance": false,
@@ -117,7 +117,7 @@
       "recent_trend_pct": 289.81593964459086,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
-      "rank_score": 0.7656843205451751
+      "rank_score": 0.7656843205451749
     }
   ]
 }
