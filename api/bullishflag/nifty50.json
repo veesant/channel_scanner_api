@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T01:10:36.433269+00:00",
+  "updated_utc": "2027-01-01T18:37:12.784623+00:00",
   "tf": "1d",
   "params": {
     "pole_bars": 10,
@@ -12,6 +12,29 @@
     "sma_fast": 20,
     "sma_slow": 50
   },
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "ticker": "SUNPHARMA.NS",
+      "tf": "1d",
+      "bars_used": 320,
+      "close": 2136.0,
+      "sma20": 2050.345001220703,
+      "sma50": 1922.2380004882812,
+      "trend_ok": true,
+      "pole_bars": 10,
+      "pole_gain_pct": 13.357704899640993,
+      "pole_high": 2176.0,
+      "pole_range": 292.300048828125,
+      "flag_bars": 8,
+      "flag_range": 97.199951171875,
+      "pullback_from_pole_high_pct": 1.8382352941176472,
+      "pullback_ok": true,
+      "tight_ok": true,
+      "flag_hold_ok": true,
+      "near_breakout": true,
+      "pattern": "bull_flag",
+      "rank_score": 2.500915406751124
+    }
+  ]
 }
