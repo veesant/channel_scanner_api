@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T18:41:36.762234+00:00",
+  "updated_utc": "2027-01-01T19:19:41.086594+00:00",
   "params": {
     "years": 3,
     "lookbacks": [
@@ -25,15 +25,15 @@
   "data": [
     {
       "ticker": "TMPV.NS",
-      "slope": -0.01321767547146462,
-      "r2": 0.9011943199883331,
+      "slope": -0.01321767547146474,
+      "r2": 0.9011943199883327,
       "inside": 1.0,
       "near_upper": 0.11538461538461539,
       "near_lower": 0.038461538461538464,
-      "pos": 0.47763121296518424,
+      "pos": 0.4776312129652041,
       "k": 2.0,
       "lookback": 26.0,
-      "annual_trend_pct": -49.70774638983036,
+      "annual_trend_pct": -49.707746389830675,
       "trend_type": "Descending",
       "near_support": false,
       "near_resistance": false,
@@ -45,7 +45,7 @@
       "recent_trend_pct": -42.76598542642673,
       "recent_trend_type": "Descending",
       "previously_descending": true,
-      "rank_score": 0.9028340386976482
+      "rank_score": 0.902834038697646
     },
     {
       "ticker": "KOTAKBANK.NS",
@@ -138,7 +138,7 @@
       "recent_trend_weeks": 6,
       "prior_trend_pct": 73.05710128939931,
       "prior_trend_type": "Ascending",
-      "recent_trend_pct": 325.2089150484838,
+      "recent_trend_pct": 325.208915048469,
       "recent_trend_type": "Ascending",
       "previously_descending": false,
       "rank_score": 0.7628064095007194
