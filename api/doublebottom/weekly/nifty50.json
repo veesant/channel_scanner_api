@@ -10,7 +10,7 @@
     "min_bounce_pct": 6.0,
     "min_rise_after_second_bottom_pct": 3.0,
     "only_matches": true,
-    "lastUpdatedTs": "2027-01-01T21:05:26.915114+00:00"
+    "lastUpdatedTs": "2027-01-02T01:08:10.897914+00:00"
   },
   "counts": {
     "total": 50,
@@ -35,33 +35,10 @@
       "second_bottom": 849.25,
       "bottom_similarity_pct": 2.042976224425964,
       "bounce_from_bottom_pct": 7.315950403898362,
-      "rise_after_second_bottom_pct": 8.095378274948484,
-      "current_close": 918.0,
+      "rise_after_second_bottom_pct": 7.683249926405653,
+      "current_close": 914.5,
       "recovered_halfway": true,
-      "rank_score": 23.368352454420883
-    },
-    {
-      "ticker": "TCS.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 2,
-      "middle_peak_bar": 3,
-      "second_bottom_bar": 5,
-      "first_bottom_date": "2026-10-26",
-      "middle_peak_date": "2026-11-02",
-      "second_bottom_date": "2026-11-16",
-      "first_bottom": 2408.199951171875,
-      "middle_peak": 2565.0,
-      "second_bottom": 2317.0,
-      "bottom_similarity_pct": 3.9361221912764353,
-      "bounce_from_bottom_pct": 6.511089278605091,
-      "rise_after_second_bottom_pct": 8.71384990693785,
-      "current_close": 2518.89990234375,
-      "recovered_halfway": true,
-      "rank_score": 21.288816994266504
+      "rank_score": 22.95622410587805
     },
     {
       "ticker": "BAJAJ-AUTO.NS",
@@ -81,10 +58,33 @@
       "second_bottom": 10192.0,
       "bottom_similarity_pct": 2.2574495836259656,
       "bounce_from_bottom_pct": 7.0545525902668755,
-      "rise_after_second_bottom_pct": 6.357927786499215,
-      "current_close": 10840.0,
+      "rise_after_second_bottom_pct": 6.406985871271585,
+      "current_close": 10845.0,
       "recovered_halfway": true,
-      "rank_score": 21.155030793140124
+      "rank_score": 21.204088877912497
+    },
+    {
+      "ticker": "TCS.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 2,
+      "middle_peak_bar": 3,
+      "second_bottom_bar": 5,
+      "first_bottom_date": "2026-10-26",
+      "middle_peak_date": "2026-11-02",
+      "second_bottom_date": "2026-11-16",
+      "first_bottom": 2408.199951171875,
+      "middle_peak": 2565.0,
+      "second_bottom": 2317.0,
+      "bottom_similarity_pct": 3.9361221912764353,
+      "bounce_from_bottom_pct": 6.511089278605091,
+      "rise_after_second_bottom_pct": 8.157099697885197,
+      "current_close": 2506.0,
+      "recovered_halfway": true,
+      "rank_score": 20.732066785213853
     },
     {
       "ticker": "POWERGRID.NS",
@@ -104,33 +104,10 @@
       "second_bottom": 261.1000061035156,
       "bottom_similarity_pct": 2.352018759876193,
       "bounce_from_bottom_pct": 8.38758842763179,
-      "rise_after_second_bottom_pct": 4.519336467686841,
-      "current_close": 272.8999938964844,
+      "rise_after_second_bottom_pct": 4.270392047430229,
+      "current_close": 272.25,
       "recovered_halfway": true,
-      "rank_score": 20.554906135442437
-    },
-    {
-      "ticker": "BAJAJFINSV.NS",
-      "tf": "1wk",
-      "bars_available": 120,
-      "pattern_detected": true,
-      "bars_used": 12,
-      "pivot_strength": 1,
-      "first_bottom_bar": 2,
-      "middle_peak_bar": 6,
-      "second_bottom_bar": 8,
-      "first_bottom_date": "2026-10-26",
-      "middle_peak_date": "2026-11-23",
-      "second_bottom_date": "2026-12-07",
-      "first_bottom": 1624.800048828125,
-      "middle_peak": 1990.0,
-      "second_bottom": 1746.0,
-      "bottom_similarity_pct": 7.459376386607667,
-      "bounce_from_bottom_pct": 13.974799541809851,
-      "rise_after_second_bottom_pct": 4.392895256121134,
-      "current_close": 1822.699951171875,
-      "recovered_halfway": false,
-      "rank_score": 18.908318411323318
+      "rank_score": 20.305961715185827
     },
     {
       "ticker": "HINDALCO.NS",
@@ -150,10 +127,33 @@
       "second_bottom": 879.2999877929688,
       "bottom_similarity_pct": 3.3133607115447306,
       "bounce_from_bottom_pct": 10.502676891067757,
-      "rise_after_second_bottom_pct": 3.3720032782536102,
-      "current_close": 908.9500122070312,
+      "rise_after_second_bottom_pct": 3.0365077422607416,
+      "current_close": 906.0,
       "recovered_halfway": false,
-      "rank_score": 18.561319457776637
+      "rank_score": 18.225823921783768
+    },
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "tf": "1wk",
+      "bars_available": 120,
+      "pattern_detected": true,
+      "bars_used": 12,
+      "pivot_strength": 1,
+      "first_bottom_bar": 2,
+      "middle_peak_bar": 6,
+      "second_bottom_bar": 8,
+      "first_bottom_date": "2026-10-26",
+      "middle_peak_date": "2026-11-23",
+      "second_bottom_date": "2026-12-07",
+      "first_bottom": 1624.800048828125,
+      "middle_peak": 1990.0,
+      "second_bottom": 1746.0,
+      "bottom_similarity_pct": 7.459376386607667,
+      "bounce_from_bottom_pct": 13.974799541809851,
+      "rise_after_second_bottom_pct": 3.3734263696484823,
+      "current_close": 1804.9000244140625,
+      "recovered_halfway": false,
+      "rank_score": 17.888849524850666
     },
     {
       "ticker": "TITAN.NS",
@@ -173,10 +173,10 @@
       "second_bottom": 4524.0,
       "bottom_similarity_pct": 7.483962936564505,
       "bounce_from_bottom_pct": 11.772769621048852,
-      "rise_after_second_bottom_pct": 4.354553492484527,
-      "current_close": 4721.0,
+      "rise_after_second_bottom_pct": 4.9955791335101685,
+      "current_close": 4750.0,
       "recovered_halfway": false,
-      "rank_score": 16.643360176968873
+      "rank_score": 17.284385817994515
     },
     {
       "ticker": "GRASIM.NS",
@@ -196,10 +196,10 @@
       "second_bottom": 3006.199951171875,
       "bottom_similarity_pct": 6.293755854364011,
       "bounce_from_bottom_pct": 8.109907949838368,
-      "rise_after_second_bottom_pct": 3.792162925009715,
-      "current_close": 3120.199951171875,
-      "recovered_halfway": false,
-      "rank_score": 13.608315020484072
+      "rise_after_second_bottom_pct": 4.1846866765826976,
+      "current_close": 3132.0,
+      "recovered_halfway": true,
+      "rank_score": 16.000838772057055
     }
   ]
 }
